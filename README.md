@@ -95,6 +95,10 @@ The assistant and the API run the same operations from one shared registry, with
 
 Changes go through the same store as the UI, so they appear at once. They are saved together with their log entries, marked *Assistant* or *API*. Items and projects have revision numbers for conflict checks, and every change accepts an idempotency key so retries never repeat it. The original task and project endpoints still work as adapters over the same operations. Endpoints, schemas, statuses, and error codes are in [docs/API.md](docs/API.md).
 
+### Raycast widget
+
+[`raycast/`](raycast/README.md) is a Raycast extension with a **Today's Tasks** widget. It shows the Today list above Raycast's Root Search, and you can mark tasks done or add to their progress without opening the app. It uses the local API, so turn that on first.
+
 ## Shortcuts
 
 | | |

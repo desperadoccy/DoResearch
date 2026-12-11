@@ -1,0 +1,72 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "doresearch",
+  "title": "DoResearch",
+  "description": "See today's DoResearch tasks in Raycast and tick them off.",
+  "icon": "extension-icon.png",
+  "author": "desperadoccy",
+  "categories": [
+    "Productivity"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macOS"
+  ],
+  "widgets": [
+    {
+      "name": "today",
+      "title": "Today's Tasks",
+      "description": "Open tasks in DoResearch's Today list: flagged, due, or in progress",
+      "interval": "10m",
+      "preferences": [
+        {
+          "name": "layout",
+          "title": "Layout",
+          "description": "Rows fit more tasks on a card; tiles show one task per column.",
+          "type": "dropdown",
+          "required": false,
+          "default": "rows",
+          "data": [
+            {
+              "title": "Rows",
+              "value": "rows"
+            },
+            {
+              "title": "Tiles",
+              "value": "tiles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "connectionFile",
+      "title": "Connection File",
+      "description": "DoResearch's api.json. Leave empty for ~/Library/Application Support/DoResearch/api.json.",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "~/Library/Application Support/DoResearch/api.json"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.16.1",
+    "@raycast/utils": "^2.3.3"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "eslint": "^9.22.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "typecheck": "tsc --noEmit"
+  }
+}
